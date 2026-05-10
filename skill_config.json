@@ -1,0 +1,8 @@
+{
+  "skill_name": "文本语气转换",
+  "skill_desc": "把任意文本转换成：正式/口语/可爱/高冷 四种语气",
+  "version": "1.0.0",
+  "author": "YourName",
+  "tags": ["llm", "skill", "tone-convert", "文本处理"],
+  "support_model": ["通用大模型", "GPT", "通义千问", "文心一言"]
+}
